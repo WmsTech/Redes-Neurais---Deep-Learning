@@ -1,0 +1,4 @@
+limiar,rejeitadas,total_teste,acuracia_estrita_pct
+0.4,528,10000,74.15
+0.7,2523,10000,65.20
+0.9,4265,10000,53.24
